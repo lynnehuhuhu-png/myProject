@@ -5,6 +5,7 @@ import router from './router'
 import '@/assets/main.scss'
 
 const app = createApp(App)
+console.log(123)
 
 app.use(createPinia())
 app.use(router)
